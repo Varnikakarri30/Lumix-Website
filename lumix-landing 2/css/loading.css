@@ -42,11 +42,12 @@
 }
 
 @keyframes smoothZoomOut {
+  0% {
+    transform: scale(12);
+    opacity: 1;
+  }
   100% {
     transform: scale(4);
-    opacity: 1;
-  }0% {
-    transform: scale(12);
     opacity: 1;
   }
 } 
